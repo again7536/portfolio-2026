@@ -131,4 +131,3 @@ MATRIX 서비스를 자동화 및 AI를 통해 활용할 수 있도록 Open API 
 2025  DEM(Digital Experience Monitoring) 기획 및 아키텍처 설계 · 캐비넷 대시보드 · GraphQL 개발 · Feature Flag
 2026  AI 에이전트 빌더 개발 · E2E 테스트 인프라
 ```
-# portfolio-2026
