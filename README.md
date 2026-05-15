@@ -8,7 +8,7 @@ UI 컴포넌트 라이브러리 설계부터 AI 에이전트 시스템 구축까
 
 ### Tech Stack
 
-`React` `TypeScript` `Vite` `GraphQL` `Spring Boot` `Java` `Apache Kafka` `Apache Flink` `RabbitMQ` `STOMP` `OpenTelemetry` `Figma`
+`React` `Vite` `GraphQL` `Spring Boot` `Java` `Apache Kafka` `Apache Flink` `RabbitMQ` `STOMP` `OpenTelemetry` `Figma`
 
 ---
 
@@ -82,7 +82,7 @@ UI 컴포넌트 라이브러리 설계부터 AI 에이전트 시스템 구축까
 
 - 경쟁사(Dynatrace) AI 기능 벤치마킹 및 자체 에이전트 아키텍처 리서치 수행
 - Spring AI 및 Langgraph4j를 기반으로 한 에이전트 빌더 설계 및 개발
-- React Flow를 활용한 에이전트 빌더 UI 개발
+- React Flow를 활용한 에이전트 빌더 UI 개발 중
 
 **성과**
 
@@ -102,11 +102,11 @@ MATRIX 서비스를 자동화 및 AI를 통해 활용할 수 있도록 Open API 
 - Open API를 설계하고, 과금을 위한 Kafka/logstash 파이프라인 구축
 - API 게이트웨이를 통해서 인증할 수 있도록 토큰 기반의 인증 체계 구축
 - Open API를 기반으로 Python SDK를 활용해 MCP 서버 POC
-- Spring AI 기반의 정식 MCP 서버 개발 참여하여 API 기반의 도구 추가 개발
+- Spring AI 기반의 정식 MCP 서버 개발에 참여하여 API 기반의 도구 추가 개발
 
 **성과**
 
-- 자동화 및 AX를 통한 MATRIX 사용 활성화
+- 자동화 및 AI를 통한 MATRIX 사용 활성화
 
 ---
 
